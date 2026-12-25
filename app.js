@@ -1,6 +1,8 @@
 /* كِسوة — page behaviour
-   1. builds the WhatsApp links
-   2. live open-now line in Cairo time
+   1. builds the WhatsApp links (general + per piece)
+   2. filters the grid from the search field and the section tabs
+   3. counts the pieces marked with the heart
+   4. live open-now line in Cairo time
    Nothing else runs. */
 
 (function () {
@@ -14,10 +16,71 @@
     return 'https://wa.me/' + WA + '?text=' + encodeURIComponent(text);
   }
 
-  document.querySelectorAll('[data-wa="general"]').forEach(function (a) {
-    a.href = wa('السلام عليكم، كنت أطّلع على صفحة ' + SHOP + ' وأريد الاستفسار');
+  function openWa(a, text) {
+    a.href = wa(text);
     a.target = '_blank';
     a.rel = 'noopener';
+  }
+
+  document.querySelectorAll('[data-item]').forEach(function (a) {
+    var name = a.getAttribute('data-item');
+    var price = a.getAttribute('data-price');
+    openWa(a, 'السلام عليكم، أريد طلب ' + name + (price ? ' (' + price + ' ج.م)' : '') + ' — من صفحة ' + SHOP);
+  });
+
+  document.querySelectorAll('[data-wa="general"]').forEach(function (a) {
+    openWa(a, 'السلام عليكم، كنت أطّلع على صفحة ' + SHOP + ' وأريد الاستفسار');
+  });
+
+  /* ---------- filter ---------- */
+
+  var q = document.getElementById('q');
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#grid .card'));
+  var count = document.getElementById('count');
+  var section = 'all';
+
+  function apply() {
+    var term = (q && q.value ? q.value : '').trim().toLowerCase();
+    var shown = 0;
+
+    cards.forEach(function (card) {
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var okTerm = !term || name.indexOf(term) > -1;
+      var okCat = section === 'all' || card.getAttribute('data-cat') === section;
+      var match = okTerm && okCat;
+      card.hidden = !match;
+      if (match) shown++;
+    });
+
+    if (count) count.textContent = shown ? shown + ' قطع' : 'لا شيء';
+  }
+
+  if (q) q.addEventListener('input', apply);
+
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      tabs.forEach(function (other) {
+        var on = other === tab;
+        other.classList.toggle('is-on', on);
+        other.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      section = tab.getAttribute('data-filter');
+      apply();
+    });
+  });
+
+  /* ---------- heart counter ---------- */
+
+  var saveCount = document.getElementById('saveCount');
+  document.querySelectorAll('.save').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var on = btn.classList.toggle('is-saved');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if (saveCount) {
+        saveCount.textContent = String(document.querySelectorAll('.save.is-saved').length);
+      }
+    });
   });
 
   /* ---------- open now, Cairo time ---------- */
