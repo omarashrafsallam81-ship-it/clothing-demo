@@ -3,88 +3,219 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>كِسوة — ملابس، الزقازيق</title>
-<meta name="description" content="كِسوة: بيت ملابس في الزقازيق. ست قطع في الموسم، قطن وكتان وصوف، وتعديل على المقاس في اليوم نفسه.">
-<meta name="theme-color" content="#FFFFFF">
+<title>كِسوة — متجر ملابس، الزقازيق</title>
+<meta name="description" content="كِسوة: متجر ملابس رجالي ونسائي وأطفال في الزقازيق. قطن وكتان وصوف، مقاسات من S إلى XXL، تعديل في اليوم نفسه، واستبدال خلال 3 أيام.">
+<meta name="theme-color" content="#F7F4EE">
 <link rel="preload" href="fonts/amiri-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/plex-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="img/i-hero.jpg">
-<link rel="stylesheet" href="styles.css?v=6">
+<link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body>
 
-<main>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9.3A4.2 4.2 0 0 1 12 7.6a4.2 4.2 0 0 1 7 3.1C19 15.6 12 20 12 20Z"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.5"/><path d="M5.5 20a6.5 6.5 0 0 1 13 0"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M4 20l1.3-4A7.6 7.6 0 1 1 8 18.6L4 20Z"/><path d="M9.2 9.4c.3 2 2.2 3.9 4.2 4.2.6.1 1.1-.3 1.1-.9v-.6l-1.6-.7-.8.8a5 5 0 0 1-1.6-1.6l.8-.8-.7-1.6h-.6c-.6 0-1 .5-.8 1.2Z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6 3h3l1.6 4-2 1.6a12 12 0 0 0 5.8 5.8l1.6-2 4 1.6v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4 5.2 2 2 0 0 1 6 3Z"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 6h10v9H3z"/><path d="M13 9h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></symbol>
+  <symbol id="i-return" viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 2.6 5.9"/><path d="M4 5v6h6"/></symbol>
+  <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="7" cy="18" r="2.4"/><circle cx="17" cy="18" r="2.4"/><path d="M8.6 16.2 17 5M15.4 16.2 7 5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 2.6v5.6c0 4.4-3 7.6-7 9.2-4-1.6-7-4.8-7-9.2V5.6Z"/><path d="M9 12l2.2 2.2L15.5 10"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M14 6l-6 6 6 6"/></symbol>
+</svg>
 
-  <section class="open">
-    <img src="img/i-hero.jpg" alt="تعليقة ملابس قطنية بألوان هادئة" width="959" height="1198">
-    <div class="open__mark">
-      <b>كِسوة</b>
-      <span>ملابس تُلبس سنوات، لا موسماً</span>
-    </div>
-    <p class="open__foot">الزقازيق · <a href="https://wa.me/201000000000" data-wa="general">واتساب</a></p>
-  </section>
-
-  <section class="statement">
-    <div class="wrap">
-      <p>ست قطع في الموسم. نصنعها لتُلبس، لا لتُعرض.</p>
-      <p class="after">قطن وكتان وصوف، بقصّة واحدة ومقاسات من S إلى XXL. القطعة تخرج من المشغل معدّلة على الجسم، والاستبدال خلال ثلاثة أيام.</p>
-    </div>
-  </section>
-
-  <section class="pieces">
-    <div class="wrap">
-      <div class="pieces__head">
-        <h2>المعروض</h2>
-        <span>شتاء ٢٠٢٦</span>
+<header class="head">
+  <div class="wrap">
+    <div class="head__row">
+      <a class="logo" href="#top">كِسوة<span>ZAGAZIG</span></a>
+      <nav class="nav" aria-label="أقسام المتجر">
+        <a href="#new">الجديد</a>
+        <a href="#shop">نسائي</a>
+        <a href="#shop">رجالي</a>
+        <a href="#shop">أطفال</a>
+        <a href="#about">عن المتجر</a>
+        <a href="#visit">المواعيد</a>
+      </nav>
+      <label class="search">
+        <svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>
+        <input type="search" id="q" placeholder="ابحث عن قطعة" aria-label="ابحث في المتجر">
+      </label>
+      <div class="head__icons">
+        <button class="cart" type="button" aria-label="المفضلة"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg><b id="saveCount">0</b></button>
+        <a href="https://wa.me/201000000000" data-wa="general" aria-label="واتساب"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg></a>
       </div>
+    </div>
+  </div>
+</header>
 
-      <article class="piece">
-        <figure>
-          <img src="img/p1.jpg" alt="قميص كتان بلون سلمون" loading="lazy" width="620" height="775">
-          <figcaption><span><span class="name">قميص كتان</span><span class="meta">M · L · XL — كتان</span></span><span class="price">٤٢٠ ج.م</span></figcaption>
-        </figure>
-      </article>
+<main id="top">
 
-      <article class="piece">
-        <figure>
-          <img src="img/p7.jpg" alt="فستان صيفي طويل" loading="lazy" width="560" height="700">
-          <figcaption><span><span class="name">فستان</span><span class="meta">S · M · L — فسكوز</span></span><span class="price">٦٢٠ ج.م</span></figcaption>
-        </figure>
-      </article>
-
-      <article class="piece">
-        <figure>
-          <img src="img/p8.jpg" alt="عباية بلون بيج" loading="lazy" width="620" height="775">
-          <figcaption><span><span class="name">عباية</span><span class="meta">52 · 54 · 56 — كريبات</span></span><span class="price">٦٩٠ ج.م</span></figcaption>
-        </figure>
-      </article>
-
-      <article class="piece">
-        <figure>
-          <img src="img/p4.jpg" alt="بلوفر صوف بلون بيج" loading="lazy" width="620" height="775">
-          <figcaption><span><span class="name">بلوفر صوف</span><span class="meta">M · L · XL — ميرينو</span></span><span class="price">٤٨٠ ج.م</span></figcaption>
-        </figure>
-      </article>
-
-      <article class="piece">
-        <figure>
-          <img src="img/p6.jpg" alt="بلوزة ساتان بلون خوخي" loading="lazy" width="620" height="775">
-          <figcaption><span><span class="name">بلوزة ساتان</span><span class="meta">S · M · L — ساتان</span></span><span class="price">٣٨٠ ج.م</span></figcaption>
-        </figure>
-      </article>
-
-      <article class="piece">
-        <figure>
-          <img src="img/p12.jpg" alt="طقم صيفي أطفال" loading="lazy" width="620" height="775">
-          <figcaption><span><span class="name">طقم أطفال</span><span class="meta">2 · 4 · 6 · 8 سنوات — قطن</span></span><span class="price">٢٦٠ ج.م</span></figcaption>
-        </figure>
-      </article>
+  <section class="hero" id="new">
+    <img src="img/i-hero.jpg" alt="تعليقة ملابس قطنية بألوان هادئة داخل المتجر" width="959" height="1198">
+    <div class="hero__veil"></div>
+    <div class="hero__in">
+      <div class="wrap" style="padding:0">
+        <h1>قطع تُلبس سنوات، <em>لا موسماً</em></h1>
+        <p>قطن وكتان وصوف، بقصّة واحدة ومقاسات من S إلى XXL. تعديل على المقاس في اليوم نفسه.</p>
+        <a class="hero__cta" href="#shop">تسوّق الموسم <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
     </div>
   </section>
 
-  <section class="atelier">
+  <section class="svc">
     <div class="wrap">
-      <div class="atelier__grid">
+      <div class="svc__in">
+        <div><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg><span><b>توصيل داخل الزقازيق</b><span>٣٠ جنيهاً · نفس اليوم</span></span></div>
+        <div><svg class="ic" aria-hidden="true"><use href="#i-return"/></svg><span><b>استبدال ٣ أيام</b><span>أو رد المبلغ</span></span></div>
+        <div><svg class="ic" aria-hidden="true"><use href="#i-scissors"/></svg><span><b>تعديل على المقاس</b><span>في المتجر، اليوم نفسه</span></span></div>
+        <div><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg><span><b>خامات مضمونة</b><span>قطن · كتان · صوف</span></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="shop">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>المعروض</h2>
+          <p>شتاء ٢٠٢٦ · الأسعار بالجنيه · المقاسات تحت كل قطعة</p>
+        </div>
+        <span class="tiny" id="count">٨ قطع</span>
+      </div>
+      <div class="tabs" role="tablist" aria-label="الأقسام">
+        <button class="tab is-on" type="button" role="tab" aria-selected="true" data-filter="all">الكل</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-filter="men">رجالي</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-filter="women">نسائي</button>
+      </div>
+      <ul class="grid" id="grid">
+        <li class="card" data-cat="men" data-price="420" data-name="قميص كتان">
+          <div class="card__media">
+            <img src="img/p1.jpg" alt="قميص كتان" loading="lazy" width="620" height="775">
+            <button class="save" type="button" aria-label="أضف قميص كتان إلى المفضلة" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></button>
+            <span class="tag">جديد</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__name">قميص كتان</h3>
+            <span class="card__meta">M · L · XL · كتان</span>
+            <span class="card__price">420 ج.م</span>
+            <a class="card__buy" href="https://wa.me/201000000000" data-item="قميص كتان" data-price="420"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>اطلب على واتساب</a>
+          </div>
+        </li>
+        <li class="card" data-cat="men" data-price="350" data-name="بولو قطن">
+          <div class="card__media">
+            <img src="img/p2.jpg" alt="بولو قطن" loading="lazy" width="620" height="775">
+            <button class="save" type="button" aria-label="أضف بولو قطن إلى المفضلة" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></button>
+            
+          </div>
+          <div class="card__body">
+            <h3 class="card__name">بولو قطن</h3>
+            <span class="card__meta">S · M · L · XL · قطن</span>
+            <span class="card__price">350 ج.م</span>
+            <a class="card__buy" href="https://wa.me/201000000000" data-item="بولو قطن" data-price="350"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>اطلب على واتساب</a>
+          </div>
+        </li>
+        <li class="card" data-cat="men" data-price="380" data-name="قميص أبيض">
+          <div class="card__media">
+            <img src="img/p3.jpg" alt="قميص أبيض" loading="lazy" width="620" height="775">
+            <button class="save" type="button" aria-label="أضف قميص أبيض إلى المفضلة" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></button>
+            
+          </div>
+          <div class="card__body">
+            <h3 class="card__name">قميص أبيض</h3>
+            <span class="card__meta">S · M · L · قطن بوبلين</span>
+            <span class="card__price">380 ج.م</span>
+            <a class="card__buy" href="https://wa.me/201000000000" data-item="قميص أبيض" data-price="380"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>اطلب على واتساب</a>
+          </div>
+        </li>
+        <li class="card" data-cat="men" data-price="480" data-name="بلوفر صوف">
+          <div class="card__media">
+            <img src="img/p4.jpg" alt="بلوفر صوف" loading="lazy" width="620" height="775">
+            <button class="save" type="button" aria-label="أضف بلوفر صوف إلى المفضلة" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></button>
+            <span class="tag">جديد</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__name">بلوفر صوف</h3>
+            <span class="card__meta">M · L · XL · صوف ميرينو</span>
+            <span class="card__price">480 ج.م</span>
+            <a class="card__buy" href="https://wa.me/201000000000" data-item="بلوفر صوف" data-price="480"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>اطلب على واتساب</a>
+          </div>
+        </li>
+        <li class="card" data-cat="men" data-price="550" data-name="بنطلون جينز">
+          <div class="card__media">
+            <img src="img/p5.jpg" alt="بنطلون جينز" loading="lazy" width="620" height="775">
+            <button class="save" type="button" aria-label="أضف بنطلون جينز إلى المفضلة" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></button>
+            
+          </div>
+          <div class="card__body">
+            <h3 class="card__name">بنطلون جينز</h3>
+            <span class="card__meta">30 · 32 · 34 · 36 · دنيم</span>
+            <span class="card__price">550 ج.م</span>
+            <a class="card__buy" href="https://wa.me/201000000000" data-item="بنطلون جينز" data-price="550"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>اطلب على واتساب</a>
+          </div>
+        </li>
+        <li class="card" data-cat="women" data-price="380" data-name="بلوزة ساتان">
+          <div class="card__media">
+            <img src="img/p6.jpg" alt="بلوزة ساتان" loading="lazy" width="620" height="775">
+            <button class="save" type="button" aria-label="أضف بلوزة ساتان إلى المفضلة" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></button>
+            
+          </div>
+          <div class="card__body">
+            <h3 class="card__name">بلوزة ساتان</h3>
+            <span class="card__meta">S · M · L · ساتان</span>
+            <span class="card__price">380 ج.م</span>
+            <a class="card__buy" href="https://wa.me/201000000000" data-item="بلوزة ساتان" data-price="380"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>اطلب على واتساب</a>
+          </div>
+        </li>
+        <li class="card" data-cat="women" data-price="620" data-name="فستان">
+          <div class="card__media">
+            <img src="img/p7.jpg" alt="فستان" loading="lazy" width="620" height="775">
+            <button class="save" type="button" aria-label="أضف فستان إلى المفضلة" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></button>
+            <span class="tag">جديد</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__name">فستان</h3>
+            <span class="card__meta">S · M · L · فسكوز</span>
+            <span class="card__price">620 ج.م</span>
+            <a class="card__buy" href="https://wa.me/201000000000" data-item="فستان" data-price="620"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>اطلب على واتساب</a>
+          </div>
+        </li>
+        <li class="card" data-cat="women" data-price="690" data-name="عباية">
+          <div class="card__media">
+            <img src="img/p8.jpg" alt="عباية" loading="lazy" width="620" height="775">
+            <button class="save" type="button" aria-label="أضف عباية إلى المفضلة" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></button>
+            
+          </div>
+          <div class="card__body">
+            <h3 class="card__name">عباية</h3>
+            <span class="card__meta">52 · 54 · 56 · كريبات</span>
+            <span class="card__price">690 ج.م</span>
+            <a class="card__buy" href="https://wa.me/201000000000" data-item="عباية" data-price="690"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>اطلب على واتساب</a>
+          </div>
+        </li>
+      </ul>
+      <p class="grid__note" id="note">الأسعار شاملة الضريبة · التعديل مجاني على أي قطعة</p>
+    </div>
+  </section>
+
+  <section class="offer">
+    <div class="wrap">
+      <div class="offer__in">
+        <div>
+          <h2>خصم ١٥٪ على أول طلب</h2>
+          <p>على أي قطعة من الموسم · حتى آخر الشهر</p>
+        </div>
+        <a href="https://wa.me/201000000000" data-wa="general">اطلب الكود <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="about">
+        <figure><img src="img/i-shop.jpg" alt="داخل المتجر: تعليقات ملابس وأرفف خشب" loading="lazy" width="900" height="600"></figure>
         <div>
           <h2>المشغل في شارع سعد زغلول، منذ ٢٠١٩</h2>
           <p>نعمل على القطن والكتان أكثر من أي شيء آخر. القطع قليلة لأن كل واحدة تُقصّ وتُخاط ثم تُقاس على الجسم قبل أن تخرج.</p>
@@ -96,22 +227,25 @@
             <div><dt>الاستبدال</dt><dd>٣ أيام</dd></div>
           </dl>
         </div>
-        <figure>
-          <img src="img/i-shop.jpg" alt="داخل المشغل: تعليقات ملابس وأرفف خشب" loading="lazy" width="900" height="600">
-        </figure>
       </div>
     </div>
   </section>
 
-  <section class="visit">
+  <section class="section" id="words">
     <div class="wrap">
-      <div class="visit__head">
-        <h2>المواعيد والعنوان</h2>
+      <div class="sec-head"><div><h2>آراء</h2><p>من سجل المتجر</p></div></div>
+      <div class="quotes">
+        <blockquote class="quote"><p>«اشتريت قميص كتان وبنطالاً، وعُدّل الكم في نصف ساعة وأنا في المتجر.»</p><footer>أحمد صبري — الزقازيق</footer></blockquote>
+        <blockquote class="quote"><p>«طلبت فستاناً على واتساب وشاهدت الصور قبل أن أذهب. وصلني المقاس بالضبط.»</p><footer>منى عبد الرحمن — الزقازيق</footer></blockquote>
       </div>
-      <p class="openstate" id="openState" aria-live="polite">
-        <span class="dot" aria-hidden="true"></span><span id="openText">…</span>
-      </p>
-      <div class="visit__grid">
+    </div>
+  </section>
+
+  <section class="section" id="visit">
+    <div class="wrap">
+      <div class="sec-head"><div><h2>المواعيد والعنوان</h2><p>شارع سعد زغلول، الزقازيق، الشرقية</p></div></div>
+      <p class="openstate" id="openState" aria-live="polite"><span class="dot" aria-hidden="true"></span><span id="openText">…</span></p>
+      <div class="visit">
         <div>
           <div class="hours" id="hours">
             <div class="hours__row" data-day="6"><span>السبت</span><span>١١ ص — ١٠ م</span></div>
@@ -122,24 +256,17 @@
             <div class="hours__row" data-day="4"><span>الخميس</span><span>١١ ص — ١٠ م</span></div>
             <div class="hours__row" data-day="5"><span>الجمعة</span><span>٢ م — ١٠ م</span></div>
           </div>
-          <p class="addr">شارع سعد زغلول، الزقازيق، الشرقية.</p>
+          <p class="addr">شارع سعد زغلول، الزقازيق، الشرقية — دقيقتان من محطة القطار.</p>
           <div class="contact-line">
-            <a href="tel:+201000000000" dir="ltr">010 0000 0000</a>
-            <a href="https://wa.me/201000000000" data-wa="general">واتساب المشغل</a>
+            <a href="tel:+201000000000" dir="ltr"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>010 0000 0000</a>
+            <a href="https://wa.me/201000000000" data-wa="general"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>واتساب المتجر</a>
           </div>
           <p class="notes"><strong>التوصيل</strong> داخل الزقازيق ٣٠ جنيهاً، وخارجها بالاتفاق.<br><strong>الاستبدال</strong> خلال ٣ أيام، بشرط أن تكون القطعة كما استلمتها.</p>
         </div>
         <div class="map">
-          <iframe title="خريطة موقع المشغل في الزقازيق" src="https://www.openstreetmap.org/export/embed.html?bbox=31.4960%2C30.5827%2C31.5080%2C30.5927&amp;layer=mapnik&amp;marker=30.5890%2C31.5030" loading="lazy"></iframe>
+          <iframe title="خريطة موقع المتجر في الزقازيق" src="https://www.openstreetmap.org/export/embed.html?bbox=31.4960%2C30.5827%2C31.5080%2C30.5927&amp;layer=mapnik&amp;marker=30.5890%2C31.5030" loading="lazy"></iframe>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="ask">
-    <div class="wrap">
-      <p>للاستفسار عن قطعة أو مقاس</p>
-      <a href="https://wa.me/201000000000" data-wa="general">واتساب</a>
     </div>
   </section>
 
@@ -147,13 +274,31 @@
 
 <footer class="foot">
   <div class="wrap">
-    <div class="foot__in">
-      <span>كِسوة — شارع سعد زغلول، الزقازيق</span>
-      <span>صفحة تجريبية · تصميم وتنفيذ <a href="https://wa.me/201011475935" target="_blank" rel="noopener">عمر سلام</a></span>
+    <div class="foot__grid">
+      <div>
+        <p class="foot__brand">كِسوة</p>
+        <p>ملابس رجالي ونسائي وأطفال في الزقازيق، منذ ٢٠١٩. قطع قليلة مختارة، وتعديل على المقاس في اليوم نفسه.</p>
+      </div>
+      <div>
+        <h3>المتجر</h3>
+        <ul><li><a href="#shop">المعروض</a></li><li><a href="#about">عن المتجر</a></li><li><a href="#words">آراء</a></li><li><a href="#visit">المواعيد</a></li></ul>
+      </div>
+      <div>
+        <h3>تواصل</h3>
+        <ul><li>شارع سعد زغلول، الزقازيق</li><li><a href="tel:+201000000000" dir="ltr">010 0000 0000</a></li><li><a href="https://wa.me/201000000000" data-wa="general">واتساب</a></li><li><a href="#" aria-label="إنستجرام (رابط تجريبي)">إنستجرام</a></li></ul>
+      </div>
+      <div>
+        <h3>المواعيد</h3>
+        <ul><li>السبت — الخميس: ١١ ص — ١٠ م</li><li>الجمعة: ٢ م — ١٠ م</li><li><a href="https://www.google.com/maps/search/?api=1&amp;query=30.5890,31.5030" target="_blank" rel="noopener">الموقع على الخريطة</a></li></ul>
+      </div>
+    </div>
+    <div class="foot__bar">
+      <span>© ٢٠٢٦ كِسوة — متجر تجريبي</span>
+      <span>تصميم وتنفيذ <a href="https://wa.me/201011475935" target="_blank" rel="noopener">عمر سلام</a></span>
     </div>
   </div>
 </footer>
 
-<script src="app.js?v=6" defer></script>
+<script src="app.js?v=7" defer></script>
 </body>
 </html>
