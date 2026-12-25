@@ -5,180 +5,480 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>كِسوة — محل ملابس رجالي وحريمي وأطفال في الزقازيق</title>
 <meta name="description" content="كِسوة: محل ملابس رجالي وحريمي وأطفال في شارع سعد زغلول، الزقازيق. أسعار بالجنيه، مقاسات من S لـ XXL، تعديل في نفس اليوم، واستبدال خلال 3 أيام. اسأل عن أي قطعة على واتساب.">
-<meta name="theme-color" content="#1F4E4A">
+<meta name="theme-color" content="#12233B">
 <link rel="preload" href="fonts/plex-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/plex-500-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="img/i-hero.jpg">
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9.3A4.2 4.2 0 0 1 12 7.6a4.2 4.2 0 0 1 7 3.1C19 15.6 12 20 12 20Z"/></symbol>
+  <symbol id="i-ruler" viewBox="0 0 24 24"><path d="M3 9h18v6H3z"/><path d="M7 9v3M11 9v3M15 9v3M19 9v3"/></symbol>
+  <symbol id="i-fabric" viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M4 10h16M4 15h16"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M4 20l1.3-4A7.6 7.6 0 1 1 8 18.6L4 20Z"/><path d="M9.2 9.4c.3 2 2.2 3.9 4.2 4.2.6.1 1.1-.3 1.1-.9v-.6l-1.6-.7-.8.8a5 5 0 0 1-1.6-1.6l.8-.8-.7-1.6h-.6c-.6 0-1 .5-.8 1.2Z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6 3h3l1.6 4-2 1.6a12 12 0 0 0 5.8 5.8l1.6-2 4 1.6v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4 5.2 2 2 0 0 1 6 3Z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.6l2.5 5.1 5.6.8-4 4 1 5.6-5.1-2.7-5.1 2.7 1-5.6-4-4 5.6-.8Z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 6h10v9H3z"/><path d="M13 9h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 2.6v5.6c0 4.4-3 7.6-7 9.2-4-1.6-7-4.8-7-9.2V5.6Z"/><path d="M9 12l2.2 2.2L15.5 10"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.4"/><path d="M12 7.6V12l3 1.8"/></symbol>
+  <symbol id="i-return" viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 2.6 5.9"/><path d="M4 5v6h6"/></symbol>
+  <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="7" cy="18" r="2.4"/><circle cx="17" cy="18" r="2.4"/><path d="M8.6 16.2 17 5M15.4 16.2 7 5"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M4 11.6V5h6.6L20 14.4 14.4 20 4 11.6Z"/><circle cx="8" cy="9" r="1.3"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M14 6l-6 6 6 6"/></symbol>
+</svg>
+
 <header class="head">
   <div class="wrap">
-    <div class="head__top">
+    <div class="head__in">
       <a class="brand" href="#top">
-        <span class="brand__name">كِسوة</span>
-        <span class="brand__sub">ملابس رجالي وحريمي وأطفال — الزقازيق</span>
+        <span class="brand__mark">ك</span>
+        <span class="brand__txt"><span class="brand__name">كِسوة</span><span class="brand__sub">ملابس رجالي وحريمي وأطفال</span></span>
       </a>
-      <a class="head__cta" href="https://wa.me/201000000000" data-wa="general">اتكلم على واتساب</a>
+      <nav class="nav" aria-label="أقسام الصفحة">
+        <a href="#top" class="is-active">الرئيسية</a>
+        <a href="#products">المنتجات</a>
+        <a href="#new">وصل حديثاً</a>
+        <a href="#about">عن المحل</a>
+        <a href="#visit">المواعيد</a>
+        <a href="#contact">تواصل</a>
+      </nav>
+      <div class="head__side">
+        <a class="head__btn" href="https://wa.me/201000000000" data-wa="general">
+          <svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>اطلب على واتساب
+        </a>
+      </div>
     </div>
-    <nav class="nav" aria-label="أقسام الصفحة">
+    <div class="head__strip" aria-hidden="true">
       <a href="#products">المنتجات</a>
       <a href="#new">وصل حديثاً</a>
-      <a href="#why">ليه كِسوة</a>
       <a href="#about">عن المحل</a>
-      <a href="#reviews">آراء العملاء</a>
-      <a href="#visit">المواعيد والموقع</a>
+      <a href="#visit">المواعيد</a>
       <a href="#contact">تواصل</a>
-    </nav>
+    </div>
   </div>
 </header>
 
 <main id="top">
 
   <section class="hero">
+    <img class="hero__img" src="img/i-hero.jpg" alt="تعليقة ملابس قطنية بألوان هادية داخل المحل" width="959" height="1198">
+    <div class="hero__scrim"></div>
     <div class="hero__in wrap">
-      <div class="hero__text">
-        <p class="eyebrow">محل ملابس · شارع سعد زغلول، الزقازيق</p>
-        <h1>ملابس رجالي وحريمي وأطفال، بنختارها قطعة قطعة</h1>
-        <p class="hero__lede">كِسوة محل في شارع سعد زغلول. بنجيب 20 موديل جديد كل شهر بدل ما نكوّم بضاعة، أغلبها قطن وكتان، ومقاسات من S لـ XXL وأطفال من 2 لـ 12 سنة. الأسعار من 250 جنيه.</p>
-        <div class="hero__actions">
-          <a class="btn" href="https://wa.me/201000000000" data-wa="general">اسأل عن قطعة على واتساب</a>
-          <a class="btn btn--quiet" href="#products">شوف المنتجات</a>
+      <p class="hero__eyebrow">محل ملابس · شارع سعد زغلول، الزقازيق</p>
+      <h1>ملابس يومية<br><em>مختارة قطعة قطعة</em></h1>
+      <p class="hero__lede">رجالي وحريمي وأطفال. بنجيب 20 موديل جديد كل شهر بدل ما نكوّم بضاعة، أغلبها قطن وكتان، ومقاسات من S لـ XXL. الأسعار من 250 جنيه.</p>
+      <div class="hero__rule"></div>
+    </div>
+  </section>
+
+  <div class="panel">
+    <div class="wrap" style="padding:0 18px">
+      <form class="panel__box" id="searchForm" role="search">
+        <label class="field">
+          <svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>
+          <input type="search" id="q" name="q" placeholder="ابحث عن قطعة: قميص، فستان، جاكيت…" aria-label="ابحث في المنتجات">
+        </label>
+        <div class="field field--sel">
+          <svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg>
+          <select id="cat" aria-label="القسم">
+            <option value="all">كل الأقسام</option>
+            <option value="men">رجالي</option>
+            <option value="women">حريمي</option>
+            <option value="kids">أطفال</option>
+          </select>
         </div>
-        <div class="hero__trust">
-          <div><b>2019</b><span>بداية المحل</span></div>
-          <div><b>3</b><span>أقسام: رجالي، حريمي، أطفال</span></div>
-          <div><b>20</b><span>موديل جديد كل شهر</span></div>
+        <div class="field field--sel">
+          <svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg>
+          <select id="price" aria-label="السعر">
+            <option value="all">كل الأسعار</option>
+            <option value="u400">أقل من 400 ج.م</option>
+            <option value="400-600">من 400 لـ 600 ج.م</option>
+            <option value="o600">أكتر من 600 ج.م</option>
+          </select>
+        </div>
+        <button class="panel__go" type="submit">
+          <svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>ابحث
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <section class="trust" aria-label="مميزات التعامل">
+    <div class="wrap">
+      <div class="trust__in">
+        <div class="trust__item">
+          <svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>
+          <div><b>تعديل في نفس اليوم</b><span>بالمحل، قبل ما نقفل</span></div>
+        </div>
+        <div class="trust__item">
+          <svg class="ic" aria-hidden="true"><use href="#i-return"/></svg>
+          <div><b>استبدال 3 أيام</b><span>أو رد المبلغ</span></div>
+        </div>
+        <div class="trust__item">
+          <svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg>
+          <div><b>توصيل 30 جنيه</b><span>داخل الزقازيق</span></div>
+        </div>
+        <div class="trust__item">
+          <svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg>
+          <div><b>مقاس مضمون</b><span>بنقيس لك بالمحل</span></div>
         </div>
       </div>
-      <figure class="hero__fig">
-        <img src="img/i-hero.jpg" alt="تعليقة ملابس قطنية بألوان هادية داخل المحل" width="959" height="1198">
-      </figure>
     </div>
   </section>
 
   <section class="section" id="new">
     <div class="wrap">
       <div class="sec-head">
-        <h2>وصل حديثاً</h2>
-        <p>آخر 3 قطع دخلت المحل الشهر ده</p>
+        <div>
+          <h2>وصل حديثاً</h2>
+          <p class="sub">آخر 3 قطع دخلت المحل الشهر ده</p>
+        </div>
+        <a class="pill" href="#products">كل المنتجات <svg class="ic" style="width:15px;height:15px" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
       <ul class="grid">
-        <li class="card">
-          <div class="card__img"><img src="img/p1.jpg" alt="قميص كتان بلون سلمون" loading="lazy" width="620" height="413"></div>
+        <li class="card" data-cat="men" data-price="420" data-name="قميص كتان">
+          <div class="card__media">
+            <img src="img/p1.jpg" alt="قميص كتان" loading="lazy" width="620" height="465">
+            <span class="badge">جديد</span>
+            <button class="save" type="button" aria-label="احفظ قميص كتان" aria-pressed="false">
+              <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>
+            </button>
+          </div>
           <div class="card__body">
+            <span class="card__loc"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>الزقازيق</span>
             <h3 class="card__name">قميص كتان</h3>
-            <div class="card__row"><span class="card__price">420 ج.م</span><span class="card__sizes">M · L · XL</span></div>
-            <a class="card__ask" href="https://wa.me/201000000000" data-item="قميص كتان" data-price="420">اسأل عنه</a>
+            <p class="card__price">420 ج.م<small>شامل الضريبة</small></p>
+            <div class="specs">
+              <span><svg class="ic" aria-hidden="true"><use href="#i-ruler"/></svg>M · L · XL</span>
+              <span><svg class="ic" aria-hidden="true"><use href="#i-fabric"/></svg>كتان</span>
+            </div>
+            <a class="card__ask" href="https://wa.me/201000000000" data-item="قميص كتان" data-price="420">
+              <svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>اسأل عنه على واتساب
+            </a>
           </div>
         </li>
-        <li class="card">
-          <div class="card__img"><img src="img/p7.jpg" alt="فستان صيفي طويل" loading="lazy" width="560" height="994"></div>
+        <li class="card" data-cat="men" data-price="350" data-name="بولو قطن">
+          <div class="card__media">
+            <img src="img/p2.jpg" alt="بولو قطن" loading="lazy" width="620" height="465">
+            
+            <button class="save" type="button" aria-label="احفظ بولو قطن" aria-pressed="false">
+              <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>
+            </button>
+          </div>
           <div class="card__body">
-            <h3 class="card__name">فستان صيفي</h3>
-            <div class="card__row"><span class="card__price">620 ج.م</span><span class="card__sizes">S · M · L</span></div>
-            <a class="card__ask" href="https://wa.me/201000000000" data-item="فستان صيفي" data-price="620">اسأل عنه</a>
+            <span class="card__loc"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>الزقازيق</span>
+            <h3 class="card__name">بولو قطن</h3>
+            <p class="card__price">350 ج.م<small>شامل الضريبة</small></p>
+            <div class="specs">
+              <span><svg class="ic" aria-hidden="true"><use href="#i-ruler"/></svg>S · M · L · XL</span>
+              <span><svg class="ic" aria-hidden="true"><use href="#i-fabric"/></svg>قطن</span>
+            </div>
+            <a class="card__ask" href="https://wa.me/201000000000" data-item="بولو قطن" data-price="350">
+              <svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>اسأل عنه على واتساب
+            </a>
           </div>
         </li>
-        <li class="card">
-          <div class="card__img"><img src="img/p10.jpg" alt="طقم بناتي بألوان فاتحة" loading="lazy" width="620" height="413"></div>
+        <li class="card" data-cat="men" data-price="380" data-name="قميص أبيض">
+          <div class="card__media">
+            <img src="img/p3.jpg" alt="قميص أبيض" loading="lazy" width="620" height="465">
+            
+            <button class="save" type="button" aria-label="احفظ قميص أبيض" aria-pressed="false">
+              <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>
+            </button>
+          </div>
           <div class="card__body">
-            <h3 class="card__name">طقم بناتي</h3>
-            <div class="card__row"><span class="card__price">320 ج.م</span><span class="card__sizes">4 · 6 · 8 · 10 سنين</span></div>
-            <a class="card__ask" href="https://wa.me/201000000000" data-item="طقم بناتي" data-price="320">اسأل عنه</a>
+            <span class="card__loc"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>الزقازيق</span>
+            <h3 class="card__name">قميص أبيض</h3>
+            <p class="card__price">380 ج.م<small>شامل الضريبة</small></p>
+            <div class="specs">
+              <span><svg class="ic" aria-hidden="true"><use href="#i-ruler"/></svg>S · M · L</span>
+              <span><svg class="ic" aria-hidden="true"><use href="#i-fabric"/></svg>قطن بوبلين</span>
+            </div>
+            <a class="card__ask" href="https://wa.me/201000000000" data-item="قميص أبيض" data-price="380">
+              <svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>اسأل عنه على واتساب
+            </a>
           </div>
         </li>
       </ul>
     </div>
   </section>
 
+  <section class="stats" aria-label="أرقام المحل">
+    <div class="wrap">
+      <div class="stats__in">
+        <div><b>2019</b><span>بداية المحل في الزقازيق</span></div>
+        <div><b>1,240</b><span>عميل اشترى مننا من ساعتها</span></div>
+        <div><b>20</b><span>موديل جديد كل شهر</span></div>
+        <div><b>3</b><span>أقسام: رجالي وحريمي وأطفال</span></div>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="products">
     <div class="wrap">
       <div class="sec-head">
-        <h2>المنتجات</h2>
-        <p>12 قطعة معروضة دلوقتي · الأسعار بالجنيه · المقاسات تحت كل قطعة</p>
+        <div>
+          <h2>كل المنتجات</h2>
+          <p class="sub">12 قطعة معروضة · الأسعار بالجنيه · المقاسات والقماش تحت كل قطعة</p>
+        </div>
+        <span class="pill" id="countPill">12 قطعة</span>
       </div>
-
-      <div class="filters" role="tablist" aria-label="أقسام المحل">
-        <button class="chip is-on" role="tab" aria-selected="true" data-filter="all">الكل</button>
-        <button class="chip" role="tab" aria-selected="false" data-filter="men">رجالي</button>
-        <button class="chip" role="tab" aria-selected="false" data-filter="women">حريمي</button>
-        <button class="chip" role="tab" aria-selected="false" data-filter="kids">أطفال</button>
-      </div>
-
       <ul class="grid" id="grid">
-        <li class="card" data-cat="men">
-          <div class="card__img"><img src="img/p1.jpg" alt="قميص كتان" loading="lazy" width="620" height="413"></div>
-          <div class="card__body"><h3 class="card__name">قميص كتان</h3>
-            <div class="card__row"><span class="card__price">420 ج.م</span><span class="card__sizes">M · L · XL</span></div>
-            <a class="card__ask" href="https://wa.me/201000000000" data-item="قميص كتان" data-price="420">اسأل عنه</a></div>
+        <li class="card" data-cat="men" data-price="420" data-name="قميص كتان">
+          <div class="card__media">
+            <img src="img/p1.jpg" alt="قميص كتان" loading="lazy" width="620" height="465">
+            <span class="badge">جديد</span>
+            <button class="save" type="button" aria-label="احفظ قميص كتان" aria-pressed="false">
+              <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>
+            </button>
+          </div>
+          <div class="card__body">
+            <span class="card__loc"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>الزقازيق</span>
+            <h3 class="card__name">قميص كتان</h3>
+            <p class="card__price">420 ج.م<small>شامل الضريبة</small></p>
+            <div class="specs">
+              <span><svg class="ic" aria-hidden="true"><use href="#i-ruler"/></svg>M · L · XL</span>
+              <span><svg class="ic" aria-hidden="true"><use href="#i-fabric"/></svg>كتان</span>
+            </div>
+            <a class="card__ask" href="https://wa.me/201000000000" data-item="قميص كتان" data-price="420">
+              <svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>اسأل عنه على واتساب
+            </a>
+          </div>
         </li>
-        <li class="card" data-cat="men">
-          <div class="card__img"><img src="img/p2.jpg" alt="بولو قطن أبيض" loading="lazy" width="620" height="775"></div>
-          <div class="card__body"><h3 class="card__name">بولو قطن</h3>
-            <div class="card__row"><span class="card__price">350 ج.م</span><span class="card__sizes">S · M · L · XL</span></div>
-            <a class="card__ask" href="https://wa.me/201000000000" data-item="بولو قطن" data-price="350">اسأل عنه</a></div>
+        <li class="card" data-cat="men" data-price="350" data-name="بولو قطن">
+          <div class="card__media">
+            <img src="img/p2.jpg" alt="بولو قطن" loading="lazy" width="620" height="465">
+            
+            <button class="save" type="button" aria-label="احفظ بولو قطن" aria-pressed="false">
+              <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>
+            </button>
+          </div>
+          <div class="card__body">
+            <span class="card__loc"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>الزقازيق</span>
+            <h3 class="card__name">بولو قطن</h3>
+            <p class="card__price">350 ج.م<small>شامل الضريبة</small></p>
+            <div class="specs">
+              <span><svg class="ic" aria-hidden="true"><use href="#i-ruler"/></svg>S · M · L · XL</span>
+              <span><svg class="ic" aria-hidden="true"><use href="#i-fabric"/></svg>قطن</span>
+            </div>
+            <a class="card__ask" href="https://wa.me/201000000000" data-item="بولو قطن" data-price="350">
+              <svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>اسأل عنه على واتساب
+            </a>
+          </div>
         </li>
-        <li class="card" data-cat="men">
-          <div class="card__img"><img src="img/p3.jpg" alt="قميص أبيض" loading="lazy" width="620" height="930"></div>
-          <div class="card__body"><h3 class="card__name">قميص أبيض</h3>
-            <div class="card__row"><span class="card__price">380 ج.م</span><span class="card__sizes">S · M · L</span></div>
-            <a class="card__ask" href="https://wa.me/201000000000" data-item="قميص أبيض" data-price="380">اسأل عنه</a></div>
+        <li class="card" data-cat="men" data-price="380" data-name="قميص أبيض">
+          <div class="card__media">
+            <img src="img/p3.jpg" alt="قميص أبيض" loading="lazy" width="620" height="465">
+            
+            <button class="save" type="button" aria-label="احفظ قميص أبيض" aria-pressed="false">
+              <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>
+            </button>
+          </div>
+          <div class="card__body">
+            <span class="card__loc"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>الزقازيق</span>
+            <h3 class="card__name">قميص أبيض</h3>
+            <p class="card__price">380 ج.م<small>شامل الضريبة</small></p>
+            <div class="specs">
+              <span><svg class="ic" aria-hidden="true"><use href="#i-ruler"/></svg>S · M · L</span>
+              <span><svg class="ic" aria-hidden="true"><use href="#i-fabric"/></svg>قطن بوبلين</span>
+            </div>
+            <a class="card__ask" href="https://wa.me/201000000000" data-item="قميص أبيض" data-price="380">
+              <svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>اسأل عنه على واتساب
+            </a>
+          </div>
         </li>
-        <li class="card" data-cat="men">
-          <div class="card__img"><img src="img/p4.jpg" alt="بلوفر صوف بلون بيج" loading="lazy" width="620" height="930"></div>
-          <div class="card__body"><h3 class="card__name">بلوفر صوف</h3>
-            <div class="card__row"><span class="card__price">480 ج.م</span><span class="card__sizes">M · L · XL</span></div>
-            <a class="card__ask" href="https://wa.me/201000000000" data-item="بلوفر صوف" data-price="480">اسأل عنه</a></div>
+        <li class="card" data-cat="men" data-price="480" data-name="بلوفر صوف">
+          <div class="card__media">
+            <img src="img/p4.jpg" alt="بلوفر صوف" loading="lazy" width="620" height="465">
+            <span class="badge">جديد</span>
+            <button class="save" type="button" aria-label="احفظ بلوفر صوف" aria-pressed="false">
+              <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>
+            </button>
+          </div>
+          <div class="card__body">
+            <span class="card__loc"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>الزقازيق</span>
+            <h3 class="card__name">بلوفر صوف</h3>
+            <p class="card__price">480 ج.م<small>شامل الضريبة</small></p>
+            <div class="specs">
+              <span><svg class="ic" aria-hidden="true"><use href="#i-ruler"/></svg>M · L · XL</span>
+              <span><svg class="ic" aria-hidden="true"><use href="#i-fabric"/></svg>صوف ميرينو</span>
+            </div>
+            <a class="card__ask" href="https://wa.me/201000000000" data-item="بلوفر صوف" data-price="480">
+              <svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>اسأل عنه على واتساب
+            </a>
+          </div>
         </li>
-        <li class="card" data-cat="men">
-          <div class="card__img"><img src="img/p5.jpg" alt="بنطلون جينز مطوي" loading="lazy" width="560" height="840"></div>
-          <div class="card__body"><h3 class="card__name">بنطلون جينز</h3>
-            <div class="card__row"><span class="card__price">550 ج.م</span><span class="card__sizes">30 · 32 · 34 · 36</span></div>
-            <a class="card__ask" href="https://wa.me/201000000000" data-item="بنطلون جينز" data-price="550">اسأل عنه</a></div>
+        <li class="card" data-cat="men" data-price="550" data-name="بنطلون جينز">
+          <div class="card__media">
+            <img src="img/p5.jpg" alt="بنطلون جينز" loading="lazy" width="620" height="465">
+            
+            <button class="save" type="button" aria-label="احفظ بنطلون جينز" aria-pressed="false">
+              <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>
+            </button>
+          </div>
+          <div class="card__body">
+            <span class="card__loc"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>الزقازيق</span>
+            <h3 class="card__name">بنطلون جينز</h3>
+            <p class="card__price">550 ج.م<small>شامل الضريبة</small></p>
+            <div class="specs">
+              <span><svg class="ic" aria-hidden="true"><use href="#i-ruler"/></svg>30 · 32 · 34 · 36</span>
+              <span><svg class="ic" aria-hidden="true"><use href="#i-fabric"/></svg>دنيم</span>
+            </div>
+            <a class="card__ask" href="https://wa.me/201000000000" data-item="بنطلون جينز" data-price="550">
+              <svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>اسأل عنه على واتساب
+            </a>
+          </div>
         </li>
-        <li class="card" data-cat="women">
-          <div class="card__img"><img src="img/p6.jpg" alt="بلوزة ساتان بلون خوخي" loading="lazy" width="620" height="775"></div>
-          <div class="card__body"><h3 class="card__name">بلوزة ساتان</h3>
-            <div class="card__row"><span class="card__price">380 ج.م</span><span class="card__sizes">S · M · L</span></div>
-            <a class="card__ask" href="https://wa.me/201000000000" data-item="بلوزة ساتان" data-price="380">اسأل عنه</a></div>
+        <li class="card" data-cat="women" data-price="380" data-name="بلوزة ساتان">
+          <div class="card__media">
+            <img src="img/p6.jpg" alt="بلوزة ساتان" loading="lazy" width="620" height="465">
+            
+            <button class="save" type="button" aria-label="احفظ بلوزة ساتان" aria-pressed="false">
+              <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>
+            </button>
+          </div>
+          <div class="card__body">
+            <span class="card__loc"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>الزقازيق</span>
+            <h3 class="card__name">بلوزة ساتان</h3>
+            <p class="card__price">380 ج.م<small>شامل الضريبة</small></p>
+            <div class="specs">
+              <span><svg class="ic" aria-hidden="true"><use href="#i-ruler"/></svg>S · M · L</span>
+              <span><svg class="ic" aria-hidden="true"><use href="#i-fabric"/></svg>ساتان</span>
+            </div>
+            <a class="card__ask" href="https://wa.me/201000000000" data-item="بلوزة ساتان" data-price="380">
+              <svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>اسأل عنه على واتساب
+            </a>
+          </div>
         </li>
-        <li class="card" data-cat="women">
-          <div class="card__img"><img src="img/p7.jpg" alt="فستان صيفي طويل" loading="lazy" width="560" height="994"></div>
-          <div class="card__body"><h3 class="card__name">فستان صيفي</h3>
-            <div class="card__row"><span class="card__price">620 ج.م</span><span class="card__sizes">S · M · L</span></div>
-            <a class="card__ask" href="https://wa.me/201000000000" data-item="فستان صيفي" data-price="620">اسأل عنه</a></div>
+        <li class="card" data-cat="women" data-price="620" data-name="فستان صيفي">
+          <div class="card__media">
+            <img src="img/p7.jpg" alt="فستان صيفي" loading="lazy" width="620" height="465">
+            <span class="badge">جديد</span>
+            <button class="save" type="button" aria-label="احفظ فستان صيفي" aria-pressed="false">
+              <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>
+            </button>
+          </div>
+          <div class="card__body">
+            <span class="card__loc"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>الزقازيق</span>
+            <h3 class="card__name">فستان صيفي</h3>
+            <p class="card__price">620 ج.م<small>شامل الضريبة</small></p>
+            <div class="specs">
+              <span><svg class="ic" aria-hidden="true"><use href="#i-ruler"/></svg>S · M · L</span>
+              <span><svg class="ic" aria-hidden="true"><use href="#i-fabric"/></svg>فسكوز</span>
+            </div>
+            <a class="card__ask" href="https://wa.me/201000000000" data-item="فستان صيفي" data-price="620">
+              <svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>اسأل عنه على واتساب
+            </a>
+          </div>
         </li>
-        <li class="card" data-cat="women">
-          <div class="card__img"><img src="img/p8.jpg" alt="عباية بلون بيج" loading="lazy" width="620" height="775"></div>
-          <div class="card__body"><h3 class="card__name">عباية</h3>
-            <div class="card__row"><span class="card__price">690 ج.م</span><span class="card__sizes">52 · 54 · 56</span></div>
-            <a class="card__ask" href="https://wa.me/201000000000" data-item="عباية" data-price="690">اسأل عنه</a></div>
+        <li class="card" data-cat="women" data-price="690" data-name="عباية">
+          <div class="card__media">
+            <img src="img/p8.jpg" alt="عباية" loading="lazy" width="620" height="465">
+            
+            <button class="save" type="button" aria-label="احفظ عباية" aria-pressed="false">
+              <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>
+            </button>
+          </div>
+          <div class="card__body">
+            <span class="card__loc"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>الزقازيق</span>
+            <h3 class="card__name">عباية</h3>
+            <p class="card__price">690 ج.م<small>شامل الضريبة</small></p>
+            <div class="specs">
+              <span><svg class="ic" aria-hidden="true"><use href="#i-ruler"/></svg>52 · 54 · 56</span>
+              <span><svg class="ic" aria-hidden="true"><use href="#i-fabric"/></svg>كريبات</span>
+            </div>
+            <a class="card__ask" href="https://wa.me/201000000000" data-item="عباية" data-price="690">
+              <svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>اسأل عنه على واتساب
+            </a>
+          </div>
         </li>
-        <li class="card" data-cat="women">
-          <div class="card__img"><img src="img/p9.jpg" alt="طقم كارديجان بلون كريمي" loading="lazy" width="620" height="930"></div>
-          <div class="card__body"><h3 class="card__name">طقم كارديجان</h3>
-            <div class="card__row"><span class="card__price">520 ج.م</span><span class="card__sizes">S · M · L</span></div>
-            <a class="card__ask" href="https://wa.me/201000000000" data-item="طقم كارديجان" data-price="520">اسأل عنه</a></div>
+        <li class="card" data-cat="women" data-price="520" data-name="طقم كارديجان">
+          <div class="card__media">
+            <img src="img/p9.jpg" alt="طقم كارديجان" loading="lazy" width="620" height="465">
+            
+            <button class="save" type="button" aria-label="احفظ طقم كارديجان" aria-pressed="false">
+              <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>
+            </button>
+          </div>
+          <div class="card__body">
+            <span class="card__loc"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>الزقازيق</span>
+            <h3 class="card__name">طقم كارديجان</h3>
+            <p class="card__price">520 ج.م<small>شامل الضريبة</small></p>
+            <div class="specs">
+              <span><svg class="ic" aria-hidden="true"><use href="#i-ruler"/></svg>S · M · L</span>
+              <span><svg class="ic" aria-hidden="true"><use href="#i-fabric"/></svg>تريكو</span>
+            </div>
+            <a class="card__ask" href="https://wa.me/201000000000" data-item="طقم كارديجان" data-price="520">
+              <svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>اسأل عنه على واتساب
+            </a>
+          </div>
         </li>
-        <li class="card" data-cat="kids">
-          <div class="card__img"><img src="img/p10.jpg" alt="طقم بناتي" loading="lazy" width="620" height="413"></div>
-          <div class="card__body"><h3 class="card__name">طقم بناتي</h3>
-            <div class="card__row"><span class="card__price">320 ج.م</span><span class="card__sizes">4 · 6 · 8 · 10 سنين</span></div>
-            <a class="card__ask" href="https://wa.me/201000000000" data-item="طقم بناتي" data-price="320">اسأل عنه</a></div>
+        <li class="card" data-cat="kids" data-price="320" data-name="طقم بناتي">
+          <div class="card__media">
+            <img src="img/p10.jpg" alt="طقم بناتي" loading="lazy" width="620" height="465">
+            
+            <button class="save" type="button" aria-label="احفظ طقم بناتي" aria-pressed="false">
+              <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>
+            </button>
+          </div>
+          <div class="card__body">
+            <span class="card__loc"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>الزقازيق</span>
+            <h3 class="card__name">طقم بناتي</h3>
+            <p class="card__price">320 ج.م<small>شامل الضريبة</small></p>
+            <div class="specs">
+              <span><svg class="ic" aria-hidden="true"><use href="#i-ruler"/></svg>4 · 6 · 8 · 10 سنين</span>
+              <span><svg class="ic" aria-hidden="true"><use href="#i-fabric"/></svg>قطن</span>
+            </div>
+            <a class="card__ask" href="https://wa.me/201000000000" data-item="طقم بناتي" data-price="320">
+              <svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>اسأل عنه على واتساب
+            </a>
+          </div>
         </li>
-        <li class="card" data-cat="kids">
-          <div class="card__img"><img src="img/p11.jpg" alt="جاكيت جينز أطفال" loading="lazy" width="620" height="386"></div>
-          <div class="card__body"><h3 class="card__name">جاكيت جينز أطفال</h3>
-            <div class="card__row"><span class="card__price">290 ج.م</span><span class="card__sizes">2 · 4 · 6 سنين</span></div>
-            <a class="card__ask" href="https://wa.me/201000000000" data-item="جاكيت جينز أطفال" data-price="290">اسأل عنه</a></div>
+        <li class="card" data-cat="kids" data-price="290" data-name="جاكيت جينز أطفال">
+          <div class="card__media">
+            <img src="img/p11.jpg" alt="جاكيت جينز أطفال" loading="lazy" width="620" height="465">
+            
+            <button class="save" type="button" aria-label="احفظ جاكيت جينز أطفال" aria-pressed="false">
+              <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>
+            </button>
+          </div>
+          <div class="card__body">
+            <span class="card__loc"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>الزقازيق</span>
+            <h3 class="card__name">جاكيت جينز أطفال</h3>
+            <p class="card__price">290 ج.م<small>شامل الضريبة</small></p>
+            <div class="specs">
+              <span><svg class="ic" aria-hidden="true"><use href="#i-ruler"/></svg>2 · 4 · 6 سنين</span>
+              <span><svg class="ic" aria-hidden="true"><use href="#i-fabric"/></svg>دنيم</span>
+            </div>
+            <a class="card__ask" href="https://wa.me/201000000000" data-item="جاكيت جينز أطفال" data-price="290">
+              <svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>اسأل عنه على واتساب
+            </a>
+          </div>
         </li>
-        <li class="card" data-cat="kids">
-          <div class="card__img"><img src="img/p12.jpg" alt="طقم صيفي أطفال" loading="lazy" width="620" height="930"></div>
-          <div class="card__body"><h3 class="card__name">طقم صيفي</h3>
-            <div class="card__row"><span class="card__price">260 ج.م</span><span class="card__sizes">2 · 4 · 6 · 8 سنين</span></div>
-            <a class="card__ask" href="https://wa.me/201000000000" data-item="طقم صيفي" data-price="260">اسأل عنه</a></div>
+        <li class="card" data-cat="kids" data-price="260" data-name="طقم صيفي">
+          <div class="card__media">
+            <img src="img/p12.jpg" alt="طقم صيفي" loading="lazy" width="620" height="465">
+            
+            <button class="save" type="button" aria-label="احفظ طقم صيفي" aria-pressed="false">
+              <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>
+            </button>
+          </div>
+          <div class="card__body">
+            <span class="card__loc"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>الزقازيق</span>
+            <h3 class="card__name">طقم صيفي</h3>
+            <p class="card__price">260 ج.م<small>شامل الضريبة</small></p>
+            <div class="specs">
+              <span><svg class="ic" aria-hidden="true"><use href="#i-ruler"/></svg>2 · 4 · 6 · 8 سنين</span>
+              <span><svg class="ic" aria-hidden="true"><use href="#i-fabric"/></svg>قطن خفيف</span>
+            </div>
+            <a class="card__ask" href="https://wa.me/201000000000" data-item="طقم صيفي" data-price="260">
+              <svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>اسأل عنه على واتساب
+            </a>
+          </div>
         </li>
       </ul>
       <p class="grid__note" id="count">12 قطعة معروضة</p>
@@ -188,37 +488,32 @@
   <section class="section" id="why">
     <div class="wrap">
       <div class="sec-head">
-        <h2>ليه الناس بترجع لكِسوة</h2>
-        <p>أربع حاجات بنعملها كل يوم في المحل</p>
+        <div>
+          <h2>ليه الناس بترجع لكِسوة</h2>
+          <p class="sub">أربع حاجات بنعملها كل يوم في المحل</p>
+        </div>
       </div>
       <div class="why">
         <div class="why__item">
+          <svg class="ic" aria-hidden="true"><use href="#i-fabric"/></svg>
           <h3>بنختار بدل ما نكوّم</h3>
-          <p>بنجيب 20 موديل في الشهر، مش 200. كل قطعة بنشوف قماشها وخياطتها قبل ما تدخل المحل، واللي مش عاجبنا مش بنعرضه.</p>
+          <p>بنجيب 20 موديل في الشهر، مش 200. بنشوف القماش والخياطة قبل ما القطعة تدخل المحل.</p>
         </div>
         <div class="why__item">
+          <svg class="ic" aria-hidden="true"><use href="#i-ruler"/></svg>
           <h3>مقاسات بتقيسها صح</h3>
-          <p>رجالي من S لـ XXL، حريمي من S لـ XL، وأطفال من 2 لـ 12 سنة. لو مقاسك خلص، بنجيبه في يومين.</p>
+          <p>رجالي من S لـ XXL، حريمي من S لـ XL، وأطفال من 2 لـ 12 سنة. المقاس اللي خلص بنجيبه في يومين.</p>
         </div>
         <div class="why__item">
-          <h3>تعديل على المقاس في نفس اليوم</h3>
-          <p>قصر كم أو تخانة بنطلون بنعملها في المحل، وتستلمها قبل ما نقفل. من غير ما تسيب القطعة يومين.</p>
+          <svg class="ic" aria-hidden="true"><use href="#i-scissors"/></svg>
+          <h3>تعديل على المقاس</h3>
+          <p>قصر كم أو تخانة بنطلون بنعملها في المحل، وتستلمها قبل ما نقفل.</p>
         </div>
         <div class="why__item">
+          <svg class="ic" aria-hidden="true"><use href="#i-return"/></svg>
           <h3>استبدال خلال 3 أيام</h3>
-          <p>لو القطعة مش على مقاسك، استبدلها خلال 3 أيام بشرط إنها تكون زي ما استلمتها. بنستبدل أو بنرد المبلغ.</p>
+          <p>لو القطعة مش على مقاسك، استبدلها خلال 3 أيام بشرط إنها زي ما استلمتها.</p>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="numbers">
-    <div class="wrap">
-      <div class="numbers__grid">
-        <div><b>2019</b><span>بداية المحل في الزقازيق</span></div>
-        <div><b>1,240</b><span>عميل اشترى مننا من ساعتها</span></div>
-        <div><b>20</b><span>موديل جديد كل شهر</span></div>
-        <div><b>3</b><span>أقسام: رجالي وحريمي وأطفال</span></div>
       </div>
     </div>
   </section>
@@ -226,15 +521,18 @@
   <section class="section" id="about">
     <div class="wrap">
       <div class="sec-head">
-        <h2>عن المحل</h2>
+        <div>
+          <h2>عن المحل</h2>
+          <p class="sub">محل صغير في شارع سعد زغلول، دقيقتين من محطة القطار</p>
+        </div>
       </div>
       <div class="about">
         <figure class="about__fig">
-          <img src="img/i-shop2.jpg" alt="داخل المحل: تعليقات ملابس وأرفف خشب" loading="lazy" width="900" height="600">
+          <img src="img/i-shop.jpg" alt="داخل المحل: تعليقات ملابس وأرفف خشب" loading="lazy" width="900" height="600">
         </figure>
-        <div>
-          <p>كِسوة محل صغير في شارع سعد زغلول، على بعد دقيقتين من محطة القطار. بنشتغل على القطن والكتان أكتر من أي حاجة تانية، والألوان عندنا هادية تنفع الشغل والخروج.</p>
-          <p>مفيش عندنا بضاعة مركونة: اللي بيخلص بنجيب بدله، واللي مبيتباعش بنشيله. بنقيس لك في المحل، وبنعدّل المقاس في نفس المكان، ولو محتاجين نجيب مقاس مش موجود بنعمله في يومين.</p>
+        <div class="about__txt">
+          <p>كِسوة محل صغير في شارع سعد زغلول. بنشتغل على القطن والكتان أكتر من أي حاجة تانية، والألوان عندنا هادية تنفع الشغل والخروج.</p>
+          <p>مفيش عندنا بضاعة مركونة: اللي بيخلص بنجيب بدله، واللي مبيتباعش بنشيله. بنقيس لك في المحل، وبنعدّل المقاس في نفس المكان.</p>
           <dl class="facts">
             <div class="facts__row"><dt>بنشتغل من</dt><dd>2019</dd></div>
             <div class="facts__row"><dt>أقسام المحل</dt><dd>رجالي · حريمي · أطفال</dd></div>
@@ -249,19 +547,24 @@
   <section class="section" id="reviews">
     <div class="wrap">
       <div class="sec-head">
-        <h2>آراء العملاء</h2>
-        <p>ثلاثة من اللي بيشتروا مننا بانتظام</p>
+        <div>
+          <h2>آراء العملاء</h2>
+          <p class="sub">ثلاثة من اللي بيشتروا مننا بانتظام</p>
+        </div>
       </div>
       <div class="reviews">
         <blockquote class="review">
+          <div class="stars" aria-label="5 من 5"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></div>
           <p>«اشتريت قميص كتان وبنطلون، واتعدّل الكم في نص ساعة وأنا قاعد. القميص اتغسل مرتين ولحد دلوقتي زي ما هو.»</p>
           <footer><b>أحمد صبري</b>الزقازيق</footer>
         </blockquote>
         <blockquote class="review">
+          <div class="stars" aria-label="5 من 5"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></div>
           <p>«طلبت فستان على واتساب وشوفت الصور قبل ما أروح. وصلني المقاس بالظبط ومفيش أي مفاجأة في اللون.»</p>
           <footer><b>منى عبد الرحمن</b>الزقازيق</footer>
         </blockquote>
         <blockquote class="review">
+          <div class="stars" aria-label="5 من 5"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></div>
           <p>«بجيب هدوم ولادي من عندهم من سنتين. الأسعار ثابتة والموديلات بتتغير، وده اللي مخلي الواحد يرجع.»</p>
           <footer><b>هدى مصطفى</b>كفر صقر</footer>
         </blockquote>
@@ -272,16 +575,16 @@
   <section class="section" id="visit">
     <div class="wrap">
       <div class="sec-head">
-        <h2>المواعيد والموقع</h2>
-        <p>شارع سعد زغلول، الزقازيق، الشرقية</p>
+        <div>
+          <h2>المواعيد والموقع</h2>
+          <p class="sub">شارع سعد زغلول، الزقازيق، الشرقية</p>
+        </div>
       </div>
-
       <p class="openstate" id="openState" aria-live="polite">
         <span class="dot" aria-hidden="true"></span><span id="openText">بنشوف المواعيد…</span>
       </p>
-
       <div class="visit">
-        <div>
+        <div class="visit__card">
           <div class="hours" id="hours">
             <div class="hours__row" data-day="6"><span>السبت</span><span>11 ص — 10 م</span></div>
             <div class="hours__row" data-day="0"><span>الأحد</span><span>11 ص — 10 م</span></div>
@@ -291,23 +594,20 @@
             <div class="hours__row" data-day="4"><span>الخميس</span><span>11 ص — 10 م</span></div>
             <div class="hours__row" data-day="5"><span>الجمعة</span><span>2 م — 10 م</span></div>
           </div>
-
-          <p class="addr" style="margin-top:18px">شارع سعد زغلول، الزقازيق، الشرقية — دقيقتين من محطة القطار.</p>
+          <p class="addr">شارع سعد زغلول، الزقازيق، الشرقية — دقيقتين من محطة القطار.</p>
           <div class="contact-list">
-            <a href="tel:+201000000000" dir="ltr">010 0000 0000</a>
-            <a href="https://wa.me/201000000000" data-wa="general">واتساب المحل</a>
+            <a href="tel:+201000000000" dir="ltr"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>010 0000 0000</a>
+            <a href="https://wa.me/201000000000" data-wa="general"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>واتساب المحل</a>
           </div>
-
           <div class="notes">
             <p><strong>التوصيل</strong><span>داخل الزقازيق 30 جنيه، وبره الزقازيق بنتفق على الرقم.</span></p>
             <p><strong>الاستبدال</strong><span>خلال 3 أيام بالمحل، بشرط إن القطعة تكون زي ما استلمتها.</span></p>
           </div>
         </div>
-
-        <div>
+        <div class="visit__card">
           <div class="map">
             <iframe title="خريطة موقع المحل في الزقازيق" src="https://www.openstreetmap.org/export/embed.html?bbox=31.4960%2C30.5827%2C31.5080%2C30.5927&amp;layer=mapnik&amp;marker=30.5890%2C31.5030" loading="lazy"></iframe>
-            <a class="map__link" href="https://www.google.com/maps/search/?api=1&amp;query=30.5890,31.5030" target="_blank" rel="noopener">افتح الموقع في خرائط جوجل</a>
+            <a class="map__link" href="https://www.google.com/maps/search/?api=1&amp;query=30.5890,31.5030" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>افتح الموقع في خرائط جوجل</a>
           </div>
         </div>
       </div>
@@ -317,8 +617,8 @@
   <section class="cta-band" id="contact">
     <div class="wrap">
       <h2>عايز تسأل عن قطعة أو مقاس؟</h2>
-      <p>ابعتلنا اسم القطعة على واتساب، وبنرد عليك بالصور والمقاسات المتاحة قبل ما تيجي المحل. لو المقاس مش موجود بنقولك إمتى هيوصل.</p>
-      <a class="btn" href="https://wa.me/201000000000" data-wa="general">افتح واتساب</a>
+      <p>ابعتلنا اسم القطعة على واتساب، وبنرد عليك بالصور والمقاسات المتاحة قبل ما تيجي المحل. ولو المقاس مش موجود بنقولك إمتى هيوصل.</p>
+      <a class="btn-gold" href="https://wa.me/201000000000" data-wa="general"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>افتح واتساب</a>
     </div>
   </section>
 
@@ -328,7 +628,7 @@
   <div class="wrap">
     <div class="foot__grid">
       <div>
-        <p class="foot__brand">كِسوة</p>
+        <p class="foot__brand"><span class="brand__mark">ك</span><b>كِسوة</b></p>
         <p class="foot__about">ملابس رجالي وحريمي وأطفال في الزقازيق، من 2019. قطع قليلة مختارة، وتعديل مقاس في نفس اليوم.</p>
       </div>
       <div>
@@ -354,17 +654,17 @@
         <ul>
           <li>السبت — الخميس: 11 ص — 10 م</li>
           <li>الجمعة: 2 م — 10 م</li>
-          <li>العنوان على الخريطة في قسم المواعيد</li>
+          <li>الموقع على الخريطة في قسم المواعيد</li>
         </ul>
       </div>
     </div>
     <div class="foot__bar">
       <span>© 2026 كِسوة — محل تجريبي</span>
-      <span class="foot__credit">صفحة تجريبية من تصميم <a href="https://wa.me/201011475935" target="_blank" rel="noopener">عمر سلام</a></span>
+      <span>صفحة تجريبية من تصميم <a href="https://wa.me/201011475935" target="_blank" rel="noopener">عمر سلام</a></span>
     </div>
   </div>
 </footer>
 
-<script src="app.js?v=2" defer></script>
+<script src="app.js?v=3" defer></script>
 </body>
 </html>
