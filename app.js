@@ -1,8 +1,7 @@
 /* كِسوة — page behaviour
-   1. builds the WhatsApp links (general + per item)
-   2. filters the product grid from the search panel (text + section + price)
+   1. builds the WhatsApp links (general + per piece)
+   2. filters the lookbook from the line under the heading (name, section, price)
    3. shows whether the shop is open right now, in Cairo time
-   4. heart button on a card toggles a saved mark
    Nothing else runs: no scroll effects, no animation. */
 
 (function () {
@@ -35,18 +34,17 @@
     openWa(a, 'السلام عليكم، كنت بشوف صفحة ' + SHOP + ' وعايز أستفسر');
   });
 
-  /* ---------- search + filter ---------- */
+  /* ---------- filter ---------- */
 
   var form = document.getElementById('searchForm');
   var q = document.getElementById('q');
-  var cat = document.getElementById('cat');
   var price = document.getElementById('price');
-  var cards = Array.prototype.slice.call(document.querySelectorAll('#grid .card'));
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#grid .item'));
   var count = document.getElementById('count');
-  var countPill = document.getElementById('countPill');
+  var section = 'all';
 
   function inPrice(range, value) {
-    if (range === 'all') return true;
     if (range === 'u400') return value < 400;
     if (range === '400-600') return value >= 400 && value <= 600;
     if (range === 'o600') return value > 600;
@@ -55,44 +53,35 @@
 
   function apply() {
     var term = (q && q.value ? q.value : '').trim().toLowerCase();
-    var section = cat ? cat.value : 'all';
     var range = price ? price.value : 'all';
     var shown = 0;
 
-    cards.forEach(function (card) {
-      var name = (card.getAttribute('data-name') || '').toLowerCase();
+    items.forEach(function (item) {
+      var name = (item.getAttribute('data-name') || '').toLowerCase();
       var okTerm = !term || name.indexOf(term) > -1;
-      var okCat = section === 'all' || card.getAttribute('data-cat') === section;
-      var okPrice = inPrice(range, parseInt(card.getAttribute('data-price'), 10));
+      var okCat = section === 'all' || item.getAttribute('data-cat') === section;
+      var okPrice = inPrice(range, parseInt(item.getAttribute('data-price'), 10));
       var match = okTerm && okCat && okPrice;
-      card.hidden = !match;
+      item.hidden = !match;
       if (match) shown++;
     });
 
-    if (count) count.textContent = shown ? shown + ' قطعة معروضة' : 'مفيش قطعة بالمواصفات دي — جرّب قسم تاني';
-    if (countPill) countPill.textContent = shown + ' قطعة';
+    if (count) count.textContent = shown ? shown + ' قطعة' : 'مفيش قطعة بالمواصفات دي';
   }
 
-  if (form) {
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
+  if (form) form.addEventListener('submit', function (e) { e.preventDefault(); apply(); });
+  if (q) q.addEventListener('input', apply);
+  if (price) price.addEventListener('change', apply);
+
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      tabs.forEach(function (other) {
+        var on = other === tab;
+        other.classList.toggle('is-on', on);
+        other.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      section = tab.getAttribute('data-filter');
       apply();
-      var target = document.getElementById('products');
-      if (target) target.scrollIntoView({ block: 'start' });
-    });
-  }
-  [q, cat, price].forEach(function (el) {
-    if (!el) return;
-    el.addEventListener('change', apply);
-    if (el === q) el.addEventListener('input', apply);
-  });
-
-  /* ---------- saved mark ---------- */
-
-  document.querySelectorAll('.save').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var on = btn.classList.toggle('is-saved');
-      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
   });
 
