@@ -1,7 +1,8 @@
 /* كِسوة — page behaviour
    1. builds the WhatsApp links (general + per item)
-   2. filters the product grid by section
+   2. filters the product grid from the search panel (text + section + price)
    3. shows whether the shop is open right now, in Cairo time
+   4. heart button on a card toggles a saved mark
    Nothing else runs: no scroll effects, no animation. */
 
 (function () {
@@ -34,30 +35,64 @@
     openWa(a, 'السلام عليكم، كنت بشوف صفحة ' + SHOP + ' وعايز أستفسر');
   });
 
-  /* ---------- product filter ---------- */
+  /* ---------- search + filter ---------- */
 
-  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var form = document.getElementById('searchForm');
+  var q = document.getElementById('q');
+  var cat = document.getElementById('cat');
+  var price = document.getElementById('price');
   var cards = Array.prototype.slice.call(document.querySelectorAll('#grid .card'));
   var count = document.getElementById('count');
+  var countPill = document.getElementById('countPill');
 
-  function applyFilter(value) {
+  function inPrice(range, value) {
+    if (range === 'all') return true;
+    if (range === 'u400') return value < 400;
+    if (range === '400-600') return value >= 400 && value <= 600;
+    if (range === 'o600') return value > 600;
+    return true;
+  }
+
+  function apply() {
+    var term = (q && q.value ? q.value : '').trim().toLowerCase();
+    var section = cat ? cat.value : 'all';
+    var range = price ? price.value : 'all';
     var shown = 0;
+
     cards.forEach(function (card) {
-      var match = value === 'all' || card.getAttribute('data-cat') === value;
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var okTerm = !term || name.indexOf(term) > -1;
+      var okCat = section === 'all' || card.getAttribute('data-cat') === section;
+      var okPrice = inPrice(range, parseInt(card.getAttribute('data-price'), 10));
+      var match = okTerm && okCat && okPrice;
       card.hidden = !match;
       if (match) shown++;
     });
-    if (count) count.textContent = shown + ' قطعة معروضة';
+
+    if (count) count.textContent = shown ? shown + ' قطعة معروضة' : 'مفيش قطعة بالمواصفات دي — جرّب قسم تاني';
+    if (countPill) countPill.textContent = shown + ' قطعة';
   }
 
-  chips.forEach(function (chip) {
-    chip.addEventListener('click', function () {
-      chips.forEach(function (other) {
-        var on = other === chip;
-        other.classList.toggle('is-on', on);
-        other.setAttribute('aria-selected', on ? 'true' : 'false');
-      });
-      applyFilter(chip.getAttribute('data-filter'));
+  if (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      apply();
+      var target = document.getElementById('products');
+      if (target) target.scrollIntoView({ block: 'start' });
+    });
+  }
+  [q, cat, price].forEach(function (el) {
+    if (!el) return;
+    el.addEventListener('change', apply);
+    if (el === q) el.addEventListener('input', apply);
+  });
+
+  /* ---------- saved mark ---------- */
+
+  document.querySelectorAll('.save').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var on = btn.classList.toggle('is-saved');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
   });
 
@@ -113,8 +148,7 @@
 
     label.textContent = text;
 
-    var rows = document.querySelectorAll('.hours__row');
-    rows.forEach(function (row) {
+    document.querySelectorAll('.hours__row').forEach(function (row) {
       row.classList.toggle('is-today', parseInt(row.getAttribute('data-day'), 10) === now.day);
     });
   }
