@@ -24,6 +24,7 @@
 @font-face{font-family:"Amiri";src:url("fonts/amiri-400-latin.woff2") format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00FF}
 
 *{box-sizing:border-box}
+[id]{scroll-margin-top:78px}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink-2);font-family:var(--sans);
   font-size:14.5px;line-height:1.7;overflow-x:hidden}
